@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:jost, "sans-serif"
+}
+.wrapper{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width:100%;
+    margin:auto;
+}
+table{
+    background-color:#343434;
+    color:white;
+    border: 1px solid blue;
+    border-collapse: collapse;
+    width:100%;
+    max-width:1280px;;
+}
+td,th{
+    border:3px groove blue;
+    padding:10px;
+    text-align:left;
+}
+tr:nth-child(even){
+    background-color:#777777;
+}
+tr:nth-child(odd){
+    background-color:#ececec;
+    color:black;
+}
+th{
+    background-color:#777777;
+    color:white;
+}

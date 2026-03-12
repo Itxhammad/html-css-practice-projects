@@ -1,0 +1,12 @@
+body{
+    background-color:black;
+    color:white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.form-main{
+    padding:20px;
+    background-color:white;
+    color:black;
+    justify-content: left;
+    border-radius:10px;
+}

@@ -1,0 +1,43 @@
+@font-face {
+    font-family: 'Gaveto';
+    src: url('/Fonts/Gaveto.eot');
+    src: url('/Fonts/Gaveto.svg') format('embedded-opentype'),
+        url('/Fonts/Gaveto.ttf') format('woff2'),
+        url('/Fonts/Gaveto.woff') format('woff'),
+        url('/Fonts/Gaveto.woff2') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gaveto Rough';
+    src: url('/Fonts/GavetoRough.eot');
+    src: url('GavetoRough.eot?#iefix') format('embedded-opentype'),
+        url('/Fonts/GavetoRough.woff2') format('woff2'),
+        url('/Fonts/GavetoRough.woff') format('woff'),
+        url('/Fonts/GavetoRough.ttf') format('truetype'),
+        url('/Fonts/GavetoRough.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Starixo';
+    src: url('/Fonts/Starixo-Regular.eot');
+    src: url('/Fonts/Starixo-Regular.eot') format('embedded-opentype'),
+        url('/Fonts/GavetoRough.woff2') format('woff2'),
+        url('/Fonts/Starixo-Regular.woff') format('woff'),
+        url('/Fonts/Starixo-Regular.ttf') format('truetype'),
+        url('/Fonts/Starixo-Regular.svg') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+h1{
+    font-family: starixo, Arial, Helvetica, sans-serif;
+}
+p{
+    font-family: Gaveto,Arial, Helvetica, sans-serif;
+}

@@ -1,0 +1,29 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+.wrapper{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items:center;
+    gap:20px;
+    height:100vh;
+}
+
+.box{
+    width:300px;
+    height:300px;
+    background-color: rgba(226, 0, 0, 0.1);
+}
+.box-1{
+    border-radius: 20px 10px 50px 30px;
+}
+.box-2{
+    border-radius: 100px 10px 
+}
+.box-3{
+    border: 40px solid transparent;
+    border-image: url(border.png) 30 stretch;
+}

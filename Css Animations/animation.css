@@ -1,0 +1,71 @@
+.main {
+  position: relative;
+  width: 400px;
+  height: 400px;
+}
+
+/* Center Logo */
+.logo {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: #00c3ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Orbit Base */
+.orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* OUTER ORBIT */
+.outer {
+  width: 350px;
+  height: 350px;
+  border: 3px solid cyan;
+  animation: spinClock 20s linear infinite;
+}
+
+/* INNER ORBIT */
+.inner {
+  width: 250px;
+  height: 250px;
+  border: 3px solid cyan;
+  animation: spinCounter 18s linear infinite;
+}
+
+/* ICON */
+.icon {
+  position: absolute;
+  top: -15px;   /* half icon height adjust */
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 30px;
+  background: teal;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+@keyframes spinClock {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes spinCounter {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to   { transform: translate(-50%, -50%) rotate(-360deg); }
+}

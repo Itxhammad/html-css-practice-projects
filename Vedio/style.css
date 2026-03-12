@@ -1,0 +1,24 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: poppins;
+    background-color: rgb(226, 225, 225);
+    color:black;
+    
+}
+.parent{
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    margin-top:20px;
+}
+.video-1{
+    flex-grow: 1;
+}
+.video-2{
+    flex-grow: 1;
+}
+.video-2{
+    flex-grow: 1;
+}

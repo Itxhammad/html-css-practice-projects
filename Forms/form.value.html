@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form value</title>
+</head>
+
+<body>
+    <div class="parent">
+        <form action="#" method="post" autocomplete="on">
+            <fieldset>
+                <legend>Value Attribute</legend>
+                <div class="fname">
+                    <label for="fname">First Name</label>
+                    <input type="text" name="fname" id="fname" value="Hammad">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Readonly</legend>
+                <div class="readonly">
+                    <label for="user">Username</label>
+                    <input type="text" name="user" id="user" value="Hammad" readonly>
+                    <div class="pass">
+                        <label for="pass">Enter Your Password</label>
+                        <input type="password" name="password" id="pass" autocomplete="off">
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Disabled</legend>
+                <div class="disabled">
+                    <label for="disabled"> Disabled Attribute</label>
+                    <input type="text" name="disabled" id="disabled" value="Disabled" disabled>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>The Size Attribute</legend>
+                <div class="size">
+                    <label for="size">The Size Attribute</label>
+                    <input type="text" name="fullname" id="size" placeholder="Full Name" size="50">
+                    <div class="max">
+                        <label for="pin">Pin</label>
+                        <input type="text" name="pin" id="pin" placeholder="Enter Your Pin" size="10" maxlength="6">
+                    </div>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Max</legend>
+                <div class="maxdate">
+                    <label for="maxdate">Enter a Date Before 2000</label>
+                    <input type="date" name="datemax" id="datemax" max="2000-01-09">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Min</legend>
+                <div class="datemin">
+                    <label for="datemin">Enter a Date After 2000</label>
+                    <input type="date" name="datemin" id="datemin" min="2000-01-09">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Quantity</legend>
+                <div class="quantity">
+                    <label for="quantity">Quantity (Between 1 to 5)</label>
+                    <input type="number" name="quantity" id="quantity" min="1" max="5">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Multiple Files</legend>
+                <div class="files">
+                    <label for="files"></label>
+                    <input type="file" name="files" id="files" value="files" multiple>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Pattern</legend>
+                <div class="pattern">
+                    <label for="country-code">Country Code</label>
+                    <input type="text" name="country-code" id="country-code" pattern="[A-Za-z]{3}"
+                        title="Three Letter Country Code">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Placeholder Attribute</legend>
+                <div class="placeholder">
+                    <label for="father"> Father Name</label>
+                    <input type="text" name="father-name" id="father" placeholder="Father Name">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Required Attribute</legend>
+                <div class="required">
+                    <label for="subject">Define Your Subject</label>
+                    <input type="text" name="subject" id="subject" placeholder="Discribe Your Subject" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>The Step Attribute</legend>
+                <div class="step">
+                    <label for="points">Points</label>
+                    <input type="number" name="points" id="points" min="3" max="30" step="3">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Autofocus</legend>
+                <div class="auto">
+                    <label for="pak">Autofocus</label>
+                    <input type="text" name="pak" id="pak" placeholder="Country Name" autofocus>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>List</legend>
+                <div class="list">
+                    <label for="list">Choose From The Predefined</label>
+                    <input list="cars" name="cars" id="list">
+                    <datalist id="cars">
+                        <option value="Honda"></option>
+                        <option value="Honda"></option>
+                        <option value="Honda"></option>
+                        <option value="Honda"></option>
+                        <option value="Honda"></option>
+                    </datalist>
+                </div>
+            </fieldset>
+            <div class="btn">
+                <input type="submit" value="Submit Your Form">
+            </div>
+        </form>
+    </div>
+
+    <div class="parent">
+        <H2>New Form With Form Attribute</H2>
+        <form action="#" method="post" id="form1">
+            <div class="first-name">
+                <input type="text" name="first-name" id="firt-name" placeholder="First Name">
+                <label for="first-name">First Name</label>
+            </div>
+        </form>
+        <div class="new">
+            <h3>Lorem, ipsum dolor.</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut numquam reiciendis repellat, harum
+                laboriosam, eum, sapiente nobis iste consequuntur quod quam dolor.</p>
+            <input type="text" name="last-name" id="last-name" placeholder="Last Name" form="form1">
+        </div>
+    </div>
+    <div class="parent">
+        <h2>The Form Action Attribute</h2>
+        <form action="#" method="post">
+            <div class="1">
+                <input type="text" name="middle-name" id="middle-name" placeholder="Middle Name">
+            </div>
+            <div class="btn">
+                <input type="submit" value="Delete Now" formaction="/delete_php">
+                <input type="submit" value="Ban Now" formaction="/ban_php">
+            </div>
+        </form>
+    </div>
+    <div class="parent">
+        <h1>The input formenctype attribute</h1>
+        <p>The formenctype attribute specifies how the form data should be encoded when submitted.</p>
+        <form action="#" method="post">
+            <input type="text" name="name" id="name" placeholder="Name of Photo">
+            <input type="file" name="photo" id="photo">
+            <input type="submit" value="Submit without Photo">
+            <input type="submit" value="Submit With Photo" formenctype="multipart/form-data">
+            <!--Formmethod-->
+            <input type="submit" value="Sumbit With Get Method" formmethod="get">
+            <input type="submit" value="Submit With Post Method" formmethod="post" formnovalidate>
+            <!--Form Target-->
+            <input type="submit" value="Sumbit in new Window" formtarget="_blank">
+        </form>
+    </div>
+</body>
+
+</html>

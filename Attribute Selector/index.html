@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attribute Selector</title>
+    <link rel="stylesheet" href="attribute.css" />
+</head>
+
+<body>
+    <div class="attributes">
+        <a href="#" class="link">Google</a>
+        <a href="#" class="another-link">Facebook</a>
+        <a href="#" class="link-three">Twitter</a>
+        <a href="#" class="instalink" target="_top">Instagram</a>
+        <a href="#" class="link-youtube" target="_blank">Youtube</a>
+        <h1 class="top">Welcome</h1>
+        <p class="top-text">Hello world!</p>
+        <p class="topcontent">Are you learning CSS?</p>
+        <h2>CSS [attribute^="value"] Selector</h2>
+
+        <h1 class="tope">Welcome</h1>
+        <p class="tope-text">Hello world!</p>
+        <p class="topecontent">Are you learning CSS?</p>
+        <h2>CSS [attribute$="value"] Selector</h2>
+
+        <div class="first_test">The first div element.</div>
+        <div class="second">The second div element.</div>
+        <div class="my-test">The third div element.</div>
+        <p class="mytest">This is some text in a paragraph.</p>
+        <h2>CSS [attribute*="value"] Selector</h2>
+
+        <div class="first_para">The first div element.</div>
+        <div class="second">The second div element.</div>
+        <div class="my-para">The third div element.</div>
+        <p class="mypara">This is some text in a paragraph.</p>
+        <h2>Style Form Elements with Attribute Selectors</h2>
+
+        <form name="input" action="" method="get">
+            Firstname: <input type="text" name="Name" value="Peter" size="20"><br>
+            Lastname: <input type="text" name="Name" value="Griffin" size="20"><br><br>
+            <input type="button" value="Button">
+        </form>
+        <p>
+            <pre>
+            Selector Description
+            [attribute] Select elements with a specific attribute
+            [attribute=value] Select elements with a specific attribute with an exact value
+            [attribute~=value] Select elements with an attribute value containing a specific word
+            [attribute|=value] Select elements with the value or value followed by hyphen
+            [attribute^=value] Select elements whose value starts with a specific value
+            [attribute$=value] Select elements whose value ends with a specific value
+            [attribute*=value] Select elements whose value contains a specific value
+            </pre>
+        </p>
+    </div>
+</body>
+
+</html>

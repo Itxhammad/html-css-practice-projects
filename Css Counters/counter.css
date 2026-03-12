@@ -1,0 +1,11 @@
+body{
+    counter-reset: headings;
+}
+h2::before{
+    counter-increment: headings;
+    content:"Service " counter(headings)": "
+}
+h2.decrement::before{
+    counter-increment: headings -1;
+    content:"Service " counter(headings)": "
+}

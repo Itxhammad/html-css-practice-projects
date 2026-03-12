@@ -1,0 +1,46 @@
+*{
+    box-sizing: border-box;
+    padding:0;  
+    margin:0;
+}
+body{
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    width:100%;
+}
+div{
+    display:flex;
+    flex-direction: column;
+    width:100;
+    max-width:1200px;
+}
+h1{
+    background-image:linear-gradient(to right,#FDBD26,#FD8326,#140071,#01003E
+ );
+    font-size:80px;
+    font-weight: 900;
+    font-family:jost;
+    text-transform: uppercase;
+
+  background-size: 300% 100%;
+     animation:move 5s linear infinite reverse;
+    background-clip:text;
+    -webkit-background-clip: text;
+    color:transparent;
+   
+}
+@keyframes move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+img {
+mask-image: url(images/mask.png);
+-webkit-mask-image: url(images/mask.png);
+-webkit-mask-repeat: no-repeat;
+mask-repeat: no-repeat;
+-webkit-mask-size: cover;
+mask-size: cover;
+}

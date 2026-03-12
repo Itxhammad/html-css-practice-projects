@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form all Input Types</title>
+    <link rel="stylesheet" href="form-style.css">
+</head>
+
+<body>
+    <div class="parent">
+        <h1>Form all Input Types</h1>
+        <form action="https://formsubmit.co/madhihuywr@gmail.com" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div class="fname">
+                    <input type="text" name="fname" id="fname" placeholder="First Name">
+                    <label for="fname">First Name</label>
+                </div>
+                <div class="lname">
+                    <input type="text" name="lname" id="lname" placeholder="Last Name">
+                    <label for="lname">Last Name</label>
+                </div>
+                <div class="email">
+                    <input type="email" name="email" id="email" placeholder="Your Email Address">
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="username">
+                    <input type="text" name="username" id="username" placeholder="Username">
+                    <label for="username">Username</label>
+                </div>
+                <div class="pwd">
+                    <input type="password" name="password" id="pwd" placeholder="Enter Your Password">
+                    <label for="pwd">Password</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Radio BTN</legend>
+                <div class="radio">
+                    <input type="radio" name="cars" id="honda" value="Honda">
+                    <label for="honda">Honda</label>
+                    <input type="radio" name="cars" id="audi" value="Audi">
+                    <label for="audi">Audi</label>
+                    <input type="radio" name="cars" id="tesla" value="Tesla">
+                    <label for="tesla">Tesla</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Checkbox</legend>
+                <div class="checkbox">
+                    <input type="checkbox" name="bike" id="bike" value="Bike">
+                    <label for="bike">Bike</label>
+                    <input type="checkbox" name="honda" id="honda1" value="Honda">
+                    <label for="honda1">Honda</label>
+                    <input type="checkbox" name="audi" id="audi1" value="Audi">
+                    <label for="audi1">Audi</label>
+                    <input type="checkbox" name="tesla" id="tesla1" value="Tesla">
+                    <label for="tesla1">Tesla</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Javascript Button</legend>
+                <div class="jsbtn">
+                    <input type="button" onclick="alert('Hammad Siddique')" value="Click Me">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Color</legend>
+                <div class="color">
+                    <input type="color" name="favcolor" id="favcolor">
+                    <label for="favcolor">Pick Your Favorite Color</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Date & Time</legend>
+                <!-- <div class="date">
+                    <input type="date" name="birthday" id="birthday">
+                    <label for="birthday">Select Your Birthday</label> -->
+                <input type="date" name="birthdate" id="birthdate" min="1990-01-01" max="2023-01-01">
+                <label for="birthdate">Selcet The Birthday Date B/W 1990 To 2023</label>
+                <div class="date-time">
+                    <input type="datetime-local" name="bdtime" id="bdtime">
+                    <label for="bdtime">Enter Your Birthday Date & Time</label>
+                </div>
+
+            </fieldset>
+            <!-- <fieldset>
+                <legend>Image submit button</legend>
+                <div class="img-btn">
+                    <input type="image" src="map.png" alt="submit" width="500">
+                </div>
+            </fieldset> -->
+            <fieldset>
+                <legend>File Upload</legend>
+                <div class="file">
+                    <input type="file" name="myfile" id="myfile">
+                    <!-- <label for="myfile">Choose a File</label> -->
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Hidden Input</legend>
+                <div class="hidden">
+                    <input type="hidden" name="user-id" value="333">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Month</legend>
+                <div class="month">
+                    <input type="month" name="month" id="month" value="Month" required>
+                    <label for="month">Selct Birthday Month</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Number</legend>
+                <div class="number">
+                    <input type="number" name="quantity" id="quantity" value="quantity" min="1" max="4">
+                    <label for="quantity">Choose Between 1 to 4</label><br>
+                    <input type="number" name="quantity2" id="quantity2" value="30" min="0" max="100" step="10">
+                    <label for="quantity2">Choose Between 0 to 100</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend> Range</legend>
+                <div class="range">
+                    <input type="range" name="volume" id="volume" value="40" min="0" max="100">
+                    <label for="volume">Raise The Volume</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Search</legend>
+                <div class="search">
+                    <input type="search" name="search" id="gsearch" placeholder="Search Now">
+                    <label for="gsearch">Search On Google</label>
+                </div>
+            </fieldset>
+            <!-- <fieldset>
+                <legend>Tel</legend>
+                <div class="tel">
+                    <input type="tel" name="phone" id="phone" placeholder="(92)-324-5469-930" pattern="92-3[0-9]{2}-[09]{4}-[0-9]{3}">
+                    <label for="phone"></label>
+                </div>
+            </fieldset> -->
+            <fieldset>
+                <legend>Time</legend>
+                <div class="time">
+                    <input type="time" name="time" id="time">
+                    <label for="time">Select The Time</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>URL</legend>
+                <div class="url">
+                    <input type="url" name="homepage" id="homepage" placeholder="Your Website Link" required>
+                    <label for="homepage"> Website Address</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Week</legend>
+                <div class="week">
+                    <input type="week" name="week" id="week">
+                    <label for="week"></label>
+                </div>
+            </fieldset>
+            <div class="submit">
+                <input type="submit" value="Submit Your Form" formenctype="multipart/form-data">
+                <input type="reset" value="Reset Now">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

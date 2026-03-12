@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="parent">
+        <div class="video-1">
+            <h1>First Video</h1>
+            <video width="400" height="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="video-2">
+            <h1>2nd Video</h1>
+            <video width="400" height="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="video-3">
+            <h1>3rd Video</h1>
+            <video width="400" height="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+    <div class="parent">
+        <div class="video-1">
+            <h1>Autoplay Video muted</h1>
+            <video width="400" height="200" autoplay muted>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="video-2">
+            <h1>2nd Video</h1>
+            <video width="400" height="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="video-3">
+            <h1>3rd Video</h1>
+            <video width="400" height="200" controls>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+    <div class="video-js">
+        <button onclick="playPause()">Play/Pause</button>
+        <button onclick="makeNormal()">Normal</button>
+        <button onclick="makeBig()">Big</button>
+        <button onclick="makeSmall()">Small></button>
+        <video width="400" height="200" id="myVideo">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

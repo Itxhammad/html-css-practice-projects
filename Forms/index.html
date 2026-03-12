@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-main">
+        <form action="submit.php" method="post" autocomplete="on"
+            oninput="total.value=parseInt(x.value)+parseInt(y.value)">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div class="input">
+                    <input type="text" name="first-name" id="fname" placeholder="First Name" required>
+                    <label for="fname">First Name</label>
+                </div>
+                <div class="input">
+                    <input type="text" name="last-name" id="lname" placeholder="Last Name" required>
+                    <label for="lname">Last Name</label>
+                </div>
+                <div class="input">
+                    <input type="email" name="email" id="email" placeholder="Your Email" required>
+                    <label for="email">Email Address</label>
+                </div>
+                <div class="input">
+                    <input type="tel" name="number" id="number" placeholder="Phone Number" required>
+                    <label for="number"> Phone Number</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Payment Options</legend>
+                <div class="input">
+                    <input type="radio" name="payment" id="cash" value="cash">
+                    <label for="cash">Cash</label>
+                </div>
+                <div class="input">
+                    <input type="radio" name="payment" id="card" value="card">
+                    <label for="card">Card</label>
+                </div>
+                <div class="input">
+                    <input type="radio" name="payment" id="online" value="online">
+                    <label for="online">Online</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Our Services Checkbox</legend>
+                <div class="input">
+                    <input type="checkbox" name="services" id="web-development" value="web-development">
+                    <label for="web-development"> Web Development</label>
+                </div>
+                <div class="input">
+                    <input type="checkbox" name="services" id="designing" value="graphic-designing">
+                    <label for="designing">Graphic Designing</label>
+                </div>
+                <div class="input">
+                    <input type="checkbox" name="services" id="seo" value="seo">
+                    <label for="seo">SEO</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend> Services Dropdown</legend>
+                <div class="input">
+                    <label for="service">Choose a Service</label>
+                    <select name="service" id="service" required>
+                        <option value="web-development">Web Development</option>
+                        <option value="graphic-designing">Graphic Designing</option>
+                        <option value="graphic">Graphic</option>
+                        <option value="seo" selected>Seo</option>
+                    </select>
+                </div>
+            </fieldset>
+            <div class="discription">
+                <textarea name="discription" id="discription" rows="5" style="width: 100%;"
+                    placeholder="Dicribe a lil bit"></textarea>
+                <label for="discription"> Discribe Your Plan</label>
+            </div>
+            <fieldset>
+                <legend>Predefined Choices</legend>
+                <div class="input">
+                    <label for="car1">Choose The Cars</label>
+                    <input list="car" id="car1" name="cars">
+                    <datalist id="car">
+                        <option value="Honda">
+                        <option value="Tesla">
+                        <option value="Audi">
+                        <option value="Toyota">
+                        <option value="Civic">
+                    </datalist>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>The Output Element</legend>
+                <div class="output">
+                    0
+                    <input type="range" name="x" id="x" value="50">
+                    100 +
+                    <input type="number" name="y" id="y" value="440">
+                    =
+                    <output name="total" for="x y"></output>
+                </div>
+            </fieldset>
+            <div class="btn">
+                <input type="submit" value="Submit Now">
+            </div>
+        </form>
+    </div>
+</body>
+</html>

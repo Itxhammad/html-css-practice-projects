@@ -1,0 +1,26 @@
+div.calc{
+    background-color: blue;
+    color:white;
+    width: calc(100% - 40px);
+    padding:20px;
+}
+div.max{
+    background-color: black;
+    color:white;
+    width: calc(100% - 40px);
+    padding:20px;
+}
+div.min{
+    width: min(100%, 600px);
+    padding:20px;
+    background-color:tomato;
+    box-sizing:border-box;
+    margin:auto;
+}
+div.clamp{
+    width: min(100%, 300px);
+    background-color:brown;
+    color:white;
+    padding:20px;
+    box-sizing: border-box;
+}

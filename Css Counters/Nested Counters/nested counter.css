@@ -1,0 +1,22 @@
+body{
+    counter-reset: heading;
+}
+h1{
+    counter-reset: subheading;
+}
+h1::before{
+    counter-increment: heading;
+    content: "Section " counter(heading) ". ";
+}
+h2::before{
+    counter-increment: subheading;
+    content: counter(heading) "." counter(subheading)" ";
+}
+ol{
+    counter-reset: list;
+    list-style-type: none;
+}
+li::before{
+    counter-increment: list;
+    content: counters(list, ".")" ";
+}

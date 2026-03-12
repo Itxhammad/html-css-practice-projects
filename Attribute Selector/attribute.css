@@ -1,0 +1,70 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height:100vh;
+    background-color: black;
+    color:white;
+}
+/* any target attribute will be changed */
+a[target]{
+    background-color:blue;
+    color:white;
+    padding:0.5em;
+    border:2px solid greenyellow;
+}
+/* only specific targeted value item will be selected  */
+a[target="_top"]{
+    background-color:white;  /* in this the instagram link color changed cuz it has the target attribute with the value of top  */
+    color:black;
+}
+/* with this ~ only the link with specific wording will be changed */
+a[class~="link"]{
+    background-color:green;
+}
+/* with this| only the specific word or class will be changed no matter it is with hyphen or not */
+[class|=top]{
+    background-color:blue;
+    padding:0.5em;
+}
+/* this attribute selector ^ select all the items which values are start with the same name no matter we used - sign or no gap or gap it does'nt matter  */
+[class^="tope"]{
+ background-color:white;
+ color:black;
+}
+/* The [attribute$="value"] selector is used to select elements whose attribute value ends with a specific value. */
+[class$="test"]{
+    background-color:green;
+    padding:1em;
+}
+/* The [attribute*="value"] selector is used to select elements whose attribute value contains a specific value. */
+[class*="para"]{
+    background-color:hotpink;
+    padding:1em;
+
+}
+/* The CSS attribute selectors can be useful for styling form elements, based on input type: */
+input[type="text"]{
+    background-color:whtie;
+    border-radius:50px;
+    padding:1em;
+    margin-bottom:1em;
+    border:none;
+    border-bottom:5px solid blue;
+}
+input[type="text"]:focus{
+    background-color:pink;
+    color:blue;
+    outline:none;
+    border-radius:50px;
+    padding:1em;
+    margin-bottom:1em;
+    border:none;
+    border-bottom:5px solid blue;
+}
+input[type="button"]{
+    background-color:yellow;
+    padding:1em;
+    margin-bottom:1em;
+    border:none;
+}

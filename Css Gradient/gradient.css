@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+.gradient{
+    display:flex;
+    flex-direction: column;
+    gap:30px;
+}
+.linear-gradient{
+    height:100vh;
+    background-image:linear-gradient(to right, rgba(0, 42, 253, 0.5),rgba(255, 89, 0, 0.5)),url('images/graphic.png');
+    /* background-image: repeating-linear-gradient(90deg,red,yellow 10%,blue 20%); */
+    background-position: center;
+    background-size: cover;
+    color:white;
+    padding:5em 1em;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+}
+.radial-gradient{
+    height:100vh;
+    background-image: radial-gradient(circle closest-corner,red 50%,blue 50%);
+    background-position: center;
+    background-size: cover;
+    color:white;
+    padding:5em 1em;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+}
+.conic-gradient{
+    height:300px;
+    width:300px;
+    background-image: conic-gradient(
+        from 90deg, red 50%,blue 50%
+    );
+    background-position: center;
+    background-size: cover;
+    color:white;
+    border-radius:100%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+}
